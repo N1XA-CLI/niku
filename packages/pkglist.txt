@@ -1,4 +1,5 @@
 adw-gtk-theme
+fastfetch
 base
 base-devel
 bc

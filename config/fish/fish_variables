@@ -1,0 +1,4 @@
+# This file contains fish universal variable definitions.
+# VERSION: 3.0
+SETUVAR fish_greeting:
+SETUVAR fish_key_bindings:fish_vi_key_bindings
